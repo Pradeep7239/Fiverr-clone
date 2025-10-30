@@ -1,0 +1,145 @@
+Folder PATH listing
+Volume serial number is DAD3-8E1F
+C:.
+³   .env.example
+³   .eslintrc.json
+³   .gitignore
+³   index.html
+³   package-lock.json
+³   package.json
+³   structure.txt
+³   vite.config.js
+³   
+ÃÄÄÄpublic
+³   ÀÄÄÄimg
+³           accessibility.png
+³           check.png
+³           clock.png
+³           coin.png
+³           delete.png
+³           dislike.png
+³           down.png
+³           facebook.png
+³           fiverrClone.png
+³           fullStackLogo.jpg
+³           greencheck.png
+³           heart.png
+³           instagram.png
+³           language.png
+³           like.png
+³           linkedin.png
+³           message.png
+³           mman.png
+³           noavatar.jpg
+³           pinterest.png
+³           recycle.png
+³           search.png
+³           star.png
+³           twitter.png
+³           
+ÀÄÄÄsrc
+    ³   App.jsx
+    ³   app.scss
+    ³   data.js
+    ³   main.jsx
+    ³   
+    ÃÄÄÄcomponents
+    ³   ÃÄÄÄcatCard
+    ³   ³       CatCard.jsx
+    ³   ³       CatCard.scss
+    ³   ³       
+    ³   ÃÄÄÄcheckoutForm
+    ³   ³       CheckoutForm.jsx
+    ³   ³       
+    ³   ÃÄÄÄfeatured
+    ³   ³       Featured.jsx
+    ³   ³       Featured.scss
+    ³   ³       
+    ³   ÃÄÄÄfooter
+    ³   ³       Footer.jsx
+    ³   ³       Footer.scss
+    ³   ³       
+    ³   ÃÄÄÄgigCard
+    ³   ³       GigCard.jsx
+    ³   ³       GigCard.scss
+    ³   ³       
+    ³   ÃÄÄÄnavbar
+    ³   ³       Navbar.jsx
+    ³   ³       Navbar.scss
+    ³   ³       
+    ³   ÃÄÄÄprojectCard
+    ³   ³       ProjectCard.jsx
+    ³   ³       ProjectCard.scss
+    ³   ³       
+    ³   ÃÄÄÄreview
+    ³   ³       Review.jsx
+    ³   ³       Review.scss
+    ³   ³       
+    ³   ÃÄÄÄreviews
+    ³   ³       Reviews.jsx
+    ³   ³       Reviews.scss
+    ³   ³       
+    ³   ÃÄÄÄslide
+    ³   ³       Slide.jsx
+    ³   ³       Slide.scss
+    ³   ³       
+    ³   ÀÄÄÄtrustedBy
+    ³           TrustedBy.jsx
+    ³           TrustedBy.scss
+    ³           
+    ÃÄÄÄpages
+    ³   ÃÄÄÄadd
+    ³   ³       Add.jsx
+    ³   ³       Add.scss
+    ³   ³       
+    ³   ÃÄÄÄgig
+    ³   ³       Gig.jsx
+    ³   ³       Gig.scss
+    ³   ³       
+    ³   ÃÄÄÄgigs
+    ³   ³       Gigs.jsx
+    ³   ³       Gigs.scss
+    ³   ³       
+    ³   ÃÄÄÄhome
+    ³   ³       Home.jsx
+    ³   ³       Home.scss
+    ³   ³       
+    ³   ÃÄÄÄlogin
+    ³   ³       Login.jsx
+    ³   ³       Login.scss
+    ³   ³       
+    ³   ÃÄÄÄmessage
+    ³   ³       Message.jsx
+    ³   ³       Message.scss
+    ³   ³       
+    ³   ÃÄÄÄmessages
+    ³   ³       Messages.jsx
+    ³   ³       Messages.scss
+    ³   ³       
+    ³   ÃÄÄÄmyGigs
+    ³   ³       MyGigs.jsx
+    ³   ³       MyGigs.scss
+    ³   ³       
+    ³   ÃÄÄÄorders
+    ³   ³       Orders.jsx
+    ³   ³       Orders.scss
+    ³   ³       
+    ³   ÃÄÄÄpay
+    ³   ³       Pay.jsx
+    ³   ³       Pay.scss
+    ³   ³       
+    ³   ÃÄÄÄregister
+    ³   ³       Register.jsx
+    ³   ³       Register.scss
+    ³   ³       
+    ³   ÀÄÄÄsuccess
+    ³           Success.jsx
+    ³           
+    ÃÄÄÄreducers
+    ³       gigReducer.js
+    ³       
+    ÀÄÄÄutils
+            getCurrentUser.js
+            newRequest.js
+            upload.js
+            

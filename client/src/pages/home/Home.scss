@@ -1,0 +1,344 @@
+.home {
+  // === Slider Wrapper (constrains swiper within max-width) ===
+  .slider-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+    overflow: visible;
+
+    .container {
+      width: 100%;
+      max-width: 1400px;
+      padding: 0 80px; // Space for arrows
+      position: relative;
+    }
+  }
+
+  .features {
+    background-color: #f1fdf7;
+    display: flex;
+    justify-content: center;
+    padding: 100px 0px;
+
+    &.dark {
+      background-color: #0d084d;
+
+      h1 {
+        color: white !important;
+      }
+
+      i {
+        font-weight: 300;
+      }
+
+      p {
+        margin-bottom: 20px;
+        color: white !important;
+      }
+
+      .title {
+        color: white !important;
+        font-weight: 300 !important;
+        font-size: 14px !important;
+      }
+
+      button {
+        background-color: #1dbf73;
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        width: max-content;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 20px;
+      }
+    }
+
+    .container {
+      width: 1400px;
+      display: flex;
+      align-items: center;
+      gap: 200px;
+
+      .item {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        &:first-child {
+          flex: 2;
+        }
+
+        &:last-child {
+          flex: 3;
+        }
+
+        img {
+          width: 100%;
+        }
+
+        h1 {
+          font-weight: 500;
+          margin-bottom: 10px;
+        }
+
+        .title {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-weight: 500;
+          font-size: 18px;
+          color: #666;
+
+          img {
+            width: 24px;
+            height: 24px;
+          }
+        }
+
+        p {
+          font-size: 18px;
+          font-weight: 300;
+          color: gray;
+          line-height: 28px;
+          letter-spacing: 1px;
+        }
+
+        video {
+          width: 100%;
+          max-width: 720px;
+        }
+      }
+    }
+  }
+
+  .explore {
+    display: flex;
+    justify-content: center;
+    padding: 100px 0px;
+
+    .container {
+      width: 1400px;
+
+      h1 {
+        color: #555;
+        margin-bottom: 40px;
+      }
+
+      .items {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+
+        .item {
+          width: 250px;
+          height: 150px;
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          cursor: pointer;
+
+          img {
+            width: 50px;
+            height: 50px;
+          }
+
+          .line {
+            width: 50px;
+            height: 2px;
+            background-color: lightgray;
+            transition: all 0.3s ease;
+          }
+
+          span {
+            font-weight: 300;
+          }
+
+          &:hover {
+            .line {
+              width: 80px;
+              background-color: #1dbf73;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // === Swiper slider styling with arrows outside slides ===
+  .swiper {
+    width: 100%;
+    padding: 20px 0;
+    position: relative;
+    overflow: visible !important; // Prevent cutting off arrows
+
+    .swiper-wrapper {
+      padding: 10px 0;
+    }
+
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      height: auto;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: #1dbf73;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+      
+      &::after {
+        font-size: 20px;
+        font-weight: bold;
+      }
+    }
+
+    .swiper-button-next {
+      right: -60px;
+    }
+
+    .swiper-button-prev {
+      left: -60px;
+    }
+
+    .swiper-button-disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+  }
+
+  // Responsive adjustments
+  @media (max-width: 1440px) {
+    .slider-wrapper .container {
+      max-width: 1200px;
+      padding: 0 60px;
+    }
+
+    .features .container,
+    .explore .container {
+      width: 1200px;
+    }
+  }
+
+  @media (max-width: 1200px) {
+    .slider-wrapper .container {
+      max-width: 1000px;
+      padding: 0 50px;
+    }
+
+    .features .container,
+    .explore .container {
+      width: 1000px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .slider-wrapper .container {
+      padding: 0 40px;
+    }
+
+    .features .container {
+      flex-direction: column;
+      gap: 50px;
+      width: 90%;
+
+      .item {
+        &:first-child,
+        &:last-child {
+          flex: 1;
+        }
+      }
+
+      video {
+        max-width: 100%;
+      }
+    }
+
+    .explore {
+      .container {
+        width: 90%;
+      }
+
+      .items .item {
+        width: 45%;
+        margin-bottom: 20px;
+      }
+    }
+
+    .swiper {
+      .swiper-button-next {
+        right: -35px;
+      }
+
+      .swiper-button-prev {
+        left: -35px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .slider-wrapper .container {
+      padding: 0 50px;
+    }
+
+    .explore .items .item {
+      width: 100%;
+    }
+
+    .swiper {
+      .swiper-button-next,
+      .swiper-button-prev {
+        width: 40px;
+        height: 40px;
+
+        &::after {
+          font-size: 16px;
+        }
+      }
+
+      .swiper-button-next {
+        right: -15px;
+      }
+
+      .swiper-button-prev {
+        left: -15px;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .slider-wrapper .container {
+      padding: 0 45px;
+    }
+
+    .swiper {
+      .swiper-button-next,
+      .swiper-button-prev {
+        width: 35px;
+        height: 35px;
+
+        &::after {
+          font-size: 14px;
+        }
+      }
+
+      .swiper-button-next {
+        right: -10px;
+      }
+
+      .swiper-button-prev {
+        left: -10px;
+      }
+    }
+  }
+}
